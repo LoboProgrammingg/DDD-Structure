@@ -13,10 +13,10 @@ packages = [{ include = "app", from = "src" }]
 python = "^3.12"
 pydantic = "^2.14.3"
 pydantic-settings = "^2.16.2"
-typer = "^0.28.0"
+typer = ">=0.28,<0.30"
 rich = "^15.0.0"
-fastapi = "^0.162.0"
-uvicorn = {extras = ["standard"], version = "^0.54.0"}
+fastapi = ">=0.162,<0.166"
+uvicorn = {extras = ["standard"], version = ">=0.54,<0.56"}
 sqlalchemy = {extras = ["asyncio"], version = "^2.1.8"}
 aiosqlite = "^0.22.1"
 asyncpg = "^0.32.0"
@@ -30,7 +30,7 @@ ruff = "^0.17.4"
 pre-commit = "^4.7.0"
 pytest-asyncio = "^1.4.1.post1"
 import-linter = "^2.16"
-httpx = "^0.28.1"
+httpx = ">=0.28.1,<0.30.0"
 
 [tool.poetry.scripts]
 task-cli = "app.interfaces.cli.main:app"
